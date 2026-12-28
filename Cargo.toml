@@ -1,0 +1,25 @@
+[package]
+name = "koakuma"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+license = "Apache-2.0"
+description = "Lightweight flat-arena file indexing, selector matching, and fair BFS search engine"
+repository = "https://github.com/pachyuri/koakuma"
+homepage = "https://github.com/pachyuri/pachyuri"
+readme = "README.md"
+keywords = ["search", "file-index", "filesystem", "bfs", "pachyuri"]
+categories = ["filesystem"]
+include = ["src/**", "Cargo.toml", "LICENSE", "README.md"]
+
+[dependencies]
+chrono = "0.4"
+globset = "0.4"
+natord = "1"
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+walkdir = "2"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
